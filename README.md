@@ -1,10 +1,10 @@
-# 🤖 Bot de survie ORB — état au 27/11/2026 21:55 (Paris)
+# 🤖 Bot de survie ORB — état au 30/11/2026 21:55 (Paris)
 
 | | |
 |---|---|
 | Capital du bot (départ 50 $) | **49.18 $** |
 | Statut | ✅ EN VIE |
-| Jours de test | 40 |
+| Jours de test | 41 |
 | Trades exécutés | 46 |
 | Gagnants | 9 % |
 | R moyen réel | -0.224 |

@@ -352,3 +352,9 @@
 - Trades exécutés : 1
   - SHOP : achat 142.06 à 10:37:27 → sortie 141.1 à 11:17:47 = **-1.18 R**
 - Résultat du jour : -0.07 $ → capital du bot : **49.18 $** (EN VIE)
+
+## Monday 30 November 2026
+- Top 5 à 09:35:32 NY : PINS (3.4x), DOCU (3.3x), ABBV (2.9x), VZ (2.9x), SPOT (2.9x)
+- Achats possibles (bougie haussière) : aucun — pas de bougie haussière dans le Top 5
+- Trades exécutés : 0
+- Résultat du jour : +0.00 $ → capital du bot : **49.18 $** (EN VIE)
