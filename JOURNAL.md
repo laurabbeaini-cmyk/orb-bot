@@ -358,3 +358,13 @@
 - Achats possibles (bougie haussière) : aucun — pas de bougie haussière dans le Top 5
 - Trades exécutés : 0
 - Résultat du jour : +0.00 $ → capital du bot : **49.18 $** (EN VIE)
+
+## Tuesday 01 December 2026
+- Top 5 à 09:35:37 NY : RIOT (6.4x), HAL (3.9x), CCL (3.2x), C (3.1x), FCX (3.0x)
+- Achats possibles (bougie haussière) : RIOT, HAL, C, FCX
+  - HAL : glissement > 0.3 R → refermé immédiatement (variante A, hors statistiques)
+- Trades exécutés : 3
+  - RIOT : achat 19.75 à 09:41:47 → sortie 19.58 à 10:09:49 = **-1.05 R**
+  - C : achat 119.6 à 09:44:10 → sortie 119.24 à 14:46:12 = **-1.12 R**
+  - FCX : achat 51.92 à 09:40:32 → sortie 52.4 à 15:55:51 = **+1.56 R**
+- Résultat du jour : -0.02 $ → capital du bot : **49.16 $** (EN VIE)
