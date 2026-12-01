@@ -2135,6 +2135,68 @@
    ],
    "final": true,
    "pnl": 0.0
+  },
+  "2026-12-01": {
+   "picks": [
+    {
+     "sym": "RIOT",
+     "trigger": 19.75,
+     "stopdist": 0.1625,
+     "relvol": 6.37,
+     "atr": 1.625,
+     "stop_placed": true
+    },
+    {
+     "sym": "HAL",
+     "trigger": 33.22,
+     "stopdist": 0.1069,
+     "relvol": 3.93,
+     "atr": 1.069,
+     "slippage_exit": true,
+     "stop_placed": true
+    },
+    {
+     "sym": "C",
+     "trigger": 119.59,
+     "stopdist": 0.3215,
+     "relvol": 3.09,
+     "atr": 3.215,
+     "stop_placed": true
+    },
+    {
+     "sym": "FCX",
+     "trigger": 51.91,
+     "stopdist": 0.3075,
+     "relvol": 3.02,
+     "atr": 3.075,
+     "stop_placed": true
+    }
+   ],
+   "equity_start": 49.1843,
+   "selected": true,
+   "selected_at": "09:35:37",
+   "top5": [
+    {
+     "sym": "RIOT",
+     "relvol": 6.370648515426051
+    },
+    {
+     "sym": "HAL",
+     "relvol": 3.934592075032855
+    },
+    {
+     "sym": "CCL",
+     "relvol": 3.218954238390178
+    },
+    {
+     "sym": "C",
+     "relvol": 3.090447928780527
+    },
+    {
+     "sym": "FCX",
+     "relvol": 3.0196143662163077
+    }
+   ]
   }
  }
 }
