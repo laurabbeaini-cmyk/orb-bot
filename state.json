@@ -2199,6 +2199,58 @@
    ],
    "final": true,
    "pnl": -0.0204
+  },
+  "2026-12-02": {
+   "picks": [
+    {
+     "sym": "MRVL",
+     "trigger": 151.12,
+     "stopdist": 1.4496,
+     "relvol": 4.06,
+     "atr": 14.496,
+     "stop_placed": true
+    },
+    {
+     "sym": "SNOW",
+     "trigger": 300.67,
+     "stopdist": 1.6372,
+     "relvol": 1.98,
+     "atr": 16.372
+    },
+    {
+     "sym": "DVN",
+     "trigger": 45.3,
+     "stopdist": 0.1449,
+     "relvol": 1.98,
+     "atr": 1.449,
+     "gap_skipped": true
+    }
+   ],
+   "equity_start": 49.1639,
+   "selected": true,
+   "selected_at": "09:35:49",
+   "top5": [
+    {
+     "sym": "MRVL",
+     "relvol": 4.062170497880551
+    },
+    {
+     "sym": "CLF",
+     "relvol": 2.4308317705584437
+    },
+    {
+     "sym": "PINS",
+     "relvol": 1.984822429906542
+    },
+    {
+     "sym": "SNOW",
+     "relvol": 1.9828326180257512
+    },
+    {
+     "sym": "DVN",
+     "relvol": 1.978906916346421
+    }
+   ]
   }
  }
 }
