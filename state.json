@@ -2215,7 +2215,8 @@
      "trigger": 300.67,
      "stopdist": 1.6372,
      "relvol": 1.98,
-     "atr": 16.372
+     "atr": 16.372,
+     "stop_placed": true
     },
     {
      "sym": "DVN",
