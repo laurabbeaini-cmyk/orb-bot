@@ -107,3 +107,6 @@ date,sym,triggered,trigger,entry,exit,t_entry,t_exit,stopdist,R,stopped,stopped_
 2026-12-01,HAL,True,33.22,33.29,33.3,09:36:23,09:37:09,0.1069,,False,False,0.655,0.29549,0.003,"glissement excessif (variante A), hors statistiques",False,A
 2026-12-01,C,True,119.59,119.6,119.24,09:44:10,14:46:12,0.3215,-1.12,True,False,0.031,0.08225,-0.0296,,False,A
 2026-12-01,FCX,True,51.91,51.92,52.4,09:40:32,15:55:51,0.3075,1.561,False,False,0.033,0.18946,0.0909,,False,A
+2026-12-02,MRVL,True,151.12,151.22,149.7,09:38:43,09:59:12,1.4496,-1.049,True,False,0.069,0.06502,-0.0988,,False,A
+2026-12-02,SNOW,True,300.67,300.82,299.72,15:47:33,15:55:50,1.6372,-0.672,False,False,0.092,0.03269,-0.036,,False,A
+2026-12-02,DVN,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A

@@ -368,3 +368,12 @@
   - C : achat 119.6 à 09:44:10 → sortie 119.24 à 14:46:12 = **-1.12 R**
   - FCX : achat 51.92 à 09:40:32 → sortie 52.4 à 15:55:51 = **+1.56 R**
 - Résultat du jour : -0.02 $ → capital du bot : **49.16 $** (EN VIE)
+
+## Wednesday 02 December 2026
+- Top 5 à 09:35:49 NY : MRVL (4.1x), CLF (2.4x), PINS (2.0x), SNOW (2.0x), DVN (2.0x)
+- Achats possibles (bougie haussière) : MRVL, SNOW, DVN
+  - DVN : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 2
+  - MRVL : achat 151.22 à 09:38:43 → sortie 149.7 à 09:59:12 = **-1.05 R**
+  - SNOW : achat 300.82 à 15:47:33 → sortie 299.72 à 15:55:50 = **-0.67 R**
+- Résultat du jour : -0.13 $ → capital du bot : **49.03 $** (EN VIE)
