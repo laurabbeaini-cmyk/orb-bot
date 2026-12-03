@@ -377,3 +377,12 @@
   - MRVL : achat 151.22 à 09:38:43 → sortie 149.7 à 09:59:12 = **-1.05 R**
   - SNOW : achat 300.82 à 15:47:33 → sortie 299.72 à 15:55:50 = **-0.67 R**
 - Résultat du jour : -0.13 $ → capital du bot : **49.03 $** (EN VIE)
+
+## Thursday 03 December 2026
+- Top 5 à 09:35:40 NY : CRM (10.5x), DOCU (8.5x), SNOW (8.3x), MARA (6.6x), PANW (5.4x)
+- Achats possibles (bougie haussière) : CRM, DOCU, PANW
+  - CRM : glissement > 0.3 R → refermé immédiatement (variante A, hors statistiques)
+  - DOCU : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 1
+  - PANW : achat 461.55 à 09:37:51 → sortie 459.03 à 09:46:39 = **-1.10 R**
+- Résultat du jour : -0.07 $ → capital du bot : **48.96 $** (EN VIE)

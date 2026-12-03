@@ -1,5 +1,5 @@
 {
- "equity": 49.0291,
+ "equity": 48.958,
  "alive": true,
  "started": "2026-09-29",
  "days": {
@@ -2307,7 +2307,9 @@
      "sym": "PANW",
      "relvol": 5.394995864832438
     }
-   ]
+   ],
+   "final": true,
+   "pnl": -0.0711
   }
  }
 }
