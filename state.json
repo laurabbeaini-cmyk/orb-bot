@@ -2254,6 +2254,60 @@
    ],
    "final": true,
    "pnl": -0.1348
+  },
+  "2026-12-03": {
+   "picks": [
+    {
+     "sym": "CRM",
+     "trigger": 172.42,
+     "stopdist": 0.8174,
+     "relvol": 10.49,
+     "atr": 8.174,
+     "slippage_exit": true,
+     "stop_placed": true
+    },
+    {
+     "sym": "DOCU",
+     "trigger": 78.69,
+     "stopdist": 0.3262,
+     "relvol": 8.54,
+     "atr": 3.262,
+     "gap_skipped": true
+    },
+    {
+     "sym": "PANW",
+     "trigger": 461.33,
+     "stopdist": 2.2935,
+     "relvol": 5.39,
+     "atr": 22.935,
+     "stop_placed": true
+    }
+   ],
+   "equity_start": 49.0291,
+   "selected": true,
+   "selected_at": "09:35:40",
+   "top5": [
+    {
+     "sym": "CRM",
+     "relvol": 10.485845401990584
+    },
+    {
+     "sym": "DOCU",
+     "relvol": 8.544671689989235
+    },
+    {
+     "sym": "SNOW",
+     "relvol": 8.343718486279922
+    },
+    {
+     "sym": "MARA",
+     "relvol": 6.645736794905269
+    },
+    {
+     "sym": "PANW",
+     "relvol": 5.394995864832438
+    }
+   ]
   }
  }
 }
