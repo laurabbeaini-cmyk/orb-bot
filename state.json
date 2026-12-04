@@ -2310,6 +2310,59 @@
    ],
    "final": true,
    "pnl": -0.0711
+  },
+  "2026-12-04": {
+   "picks": [
+    {
+     "sym": "DOCU",
+     "trigger": 91.95,
+     "stopdist": 0.3474,
+     "relvol": 9.05,
+     "atr": 3.474,
+     "slippage_exit": true,
+     "stop_placed": true
+    },
+    {
+     "sym": "ORCL",
+     "trigger": 102.45,
+     "stopdist": 0.7173,
+     "relvol": 3.86,
+     "atr": 7.173
+    },
+    {
+     "sym": "NET",
+     "trigger": 377.11,
+     "stopdist": 2.4201,
+     "relvol": 3.02,
+     "atr": 24.201,
+     "stop_placed": true
+    }
+   ],
+   "equity_start": 48.958,
+   "selected": true,
+   "selected_at": "09:35:32",
+   "top5": [
+    {
+     "sym": "DOCU",
+     "relvol": 9.050895192114263
+    },
+    {
+     "sym": "JNJ",
+     "relvol": 4.185707944962273
+    },
+    {
+     "sym": "ORCL",
+     "relvol": 3.8602767245176435
+    },
+    {
+     "sym": "NET",
+     "relvol": 3.0249504296100462
+    },
+    {
+     "sym": "ARM",
+     "relvol": 2.979112134462353
+    }
+   ]
   }
  }
 }
