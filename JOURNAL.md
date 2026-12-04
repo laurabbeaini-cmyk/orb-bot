@@ -386,3 +386,11 @@
 - Trades exécutés : 1
   - PANW : achat 461.55 à 09:37:51 → sortie 459.03 à 09:46:39 = **-1.10 R**
 - Résultat du jour : -0.07 $ → capital du bot : **48.96 $** (EN VIE)
+
+## Friday 04 December 2026
+- Top 5 à 09:35:32 NY : DOCU (9.1x), JNJ (4.2x), ORCL (3.9x), NET (3.0x), ARM (3.0x)
+- Achats possibles (bougie haussière) : DOCU, ORCL, NET
+  - DOCU : glissement > 0.3 R → refermé immédiatement (variante A, hors statistiques)
+- Trades exécutés : 1
+  - NET : achat 377.37 à 09:36:06 → sortie 373.01 à 09:38:11 = **-1.80 R**
+- Résultat du jour : -0.12 $ → capital du bot : **48.84 $** (EN VIE)

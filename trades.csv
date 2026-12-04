@@ -113,3 +113,6 @@ date,sym,triggered,trigger,entry,exit,t_entry,t_exit,stopdist,R,stopped,stopped_
 2026-12-03,CRM,True,172.42,172.88,172.57,09:38:20,09:38:22,0.8174,,False,False,0.563,0.05672,-0.0176,"glissement excessif (variante A), hors statistiques",False,A
 2026-12-03,DOCU,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A
 2026-12-03,PANW,True,461.33,461.55,459.03,09:37:51,09:46:39,2.2935,-1.099,True,False,0.096,0.02125,-0.0535,,False,A
+2026-12-04,DOCU,True,91.95,92.72,92.64,09:35:50,09:36:05,0.3474,,False,False,2.216,0.1056,-0.0084,"glissement excessif (variante A), hors statistiques",False,A
+2026-12-04,ORCL,False,,,,,,,,,,,,,,,A
+2026-12-04,NET,True,377.11,377.37,373.01,09:36:06,09:38:11,2.4201,-1.802,True,False,0.107,0.02595,-0.1131,,False,A

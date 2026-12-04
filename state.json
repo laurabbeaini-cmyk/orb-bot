@@ -1,5 +1,5 @@
 {
- "equity": 48.958,
+ "equity": 48.8364,
  "alive": true,
  "started": "2026-09-29",
  "days": {
@@ -2362,7 +2362,9 @@
      "sym": "ARM",
      "relvol": 2.979112134462353
     }
-   ]
+   ],
+   "final": true,
+   "pnl": -0.1216
   }
  }
 }
