@@ -2365,6 +2365,65 @@
    ],
    "final": true,
    "pnl": -0.1216
+  },
+  "2026-12-07": {
+   "picks": [
+    {
+     "sym": "RBLX",
+     "trigger": 67.19,
+     "stopdist": 0.3518,
+     "relvol": 5.08,
+     "atr": 3.518
+    },
+    {
+     "sym": "SHOP",
+     "trigger": 152.85,
+     "stopdist": 0.8295,
+     "relvol": 3.99,
+     "atr": 8.295,
+     "stop_placed": true
+    },
+    {
+     "sym": "PFE",
+     "trigger": 29.06,
+     "stopdist": 0.0593,
+     "relvol": 2.47,
+     "atr": 0.593
+    },
+    {
+     "sym": "AFRM",
+     "trigger": 62.47,
+     "stopdist": 0.3497,
+     "relvol": 2.17,
+     "atr": 3.497,
+     "gap_skipped": true
+    }
+   ],
+   "equity_start": 48.8364,
+   "selected": true,
+   "selected_at": "09:35:36",
+   "top5": [
+    {
+     "sym": "TSLA",
+     "relvol": 5.849835690812974
+    },
+    {
+     "sym": "RBLX",
+     "relvol": 5.077303284170908
+    },
+    {
+     "sym": "SHOP",
+     "relvol": 3.991332382664765
+    },
+    {
+     "sym": "PFE",
+     "relvol": 2.4749988624125954
+    },
+    {
+     "sym": "AFRM",
+     "relvol": 2.172362444158022
+    }
+   ]
   }
  }
 }
