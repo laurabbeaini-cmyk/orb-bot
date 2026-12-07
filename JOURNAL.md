@@ -394,3 +394,11 @@
 - Trades exécutés : 1
   - NET : achat 377.37 à 09:36:06 → sortie 373.01 à 09:38:11 = **-1.80 R**
 - Résultat du jour : -0.12 $ → capital du bot : **48.84 $** (EN VIE)
+
+## Monday 07 December 2026
+- Top 5 à 09:35:36 NY : TSLA (5.8x), RBLX (5.1x), SHOP (4.0x), PFE (2.5x), AFRM (2.2x)
+- Achats possibles (bougie haussière) : RBLX, SHOP, PFE, AFRM
+  - AFRM : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 1
+  - SHOP : achat 152.9 à 09:42:20 → sortie 151.75 à 11:33:07 = **-1.39 R**
+- Résultat du jour : -0.07 $ → capital du bot : **48.76 $** (EN VIE)
