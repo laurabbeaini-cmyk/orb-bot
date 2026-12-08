@@ -120,3 +120,7 @@ date,sym,triggered,trigger,entry,exit,t_entry,t_exit,stopdist,R,stopped,stopped_
 2026-12-07,SHOP,True,152.85,152.9,151.75,09:42:20,11:33:07,0.8295,-1.386,True,False,0.06,0.06388,-0.0735,,False,A
 2026-12-07,PFE,False,,,,,,,,,,,,,,,A
 2026-12-07,AFRM,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A
+2026-12-08,T,True,22.11,22.12,22.05,09:38:02,09:40:14,0.0558,-1.254,True,False,0.179,0.44089,-0.0309,,False,A
+2026-12-08,CMCSA,True,26.79,26.81,26.72,09:38:59,12:06:08,0.07,-1.286,True,False,0.286,0.36377,-0.0327,,False,A
+2026-12-08,CVS,False,,,,,,,,,,,,,,,A
+2026-12-08,JNJ,True,269.02,269.79,269.4,09:36:56,09:37:05,0.5942,,False,False,1.296,0.03615,-0.0141,"glissement excessif (variante A), hors statistiques",False,A

@@ -402,3 +402,12 @@
 - Trades exécutés : 1
   - SHOP : achat 152.9 à 09:42:20 → sortie 151.75 à 11:33:07 = **-1.39 R**
 - Résultat du jour : -0.07 $ → capital du bot : **48.76 $** (EN VIE)
+
+## Tuesday 08 December 2026
+- Top 5 à 09:35:34 NY : T (7.8x), CMCSA (3.6x), CVS (3.1x), META (3.0x), JNJ (2.9x)
+- Achats possibles (bougie haussière) : T, CMCSA, CVS, JNJ
+  - JNJ : glissement > 0.3 R → refermé immédiatement (variante A, hors statistiques)
+- Trades exécutés : 2
+  - T : achat 22.12 à 09:38:02 → sortie 22.05 à 09:40:14 = **-1.25 R**
+  - CMCSA : achat 26.81 à 09:38:59 → sortie 26.72 à 12:06:08 = **-1.29 R**
+- Résultat du jour : -0.08 $ → capital du bot : **48.69 $** (EN VIE)
