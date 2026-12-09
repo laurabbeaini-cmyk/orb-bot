@@ -411,3 +411,12 @@
   - T : achat 22.12 à 09:38:02 → sortie 22.05 à 09:40:14 = **-1.25 R**
   - CMCSA : achat 26.81 à 09:38:59 → sortie 26.72 à 12:06:08 = **-1.29 R**
 - Résultat du jour : -0.08 $ → capital du bot : **48.69 $** (EN VIE)
+
+## Wednesday 09 December 2026
+- Top 5 à 09:35:33 NY : RIVN (4.2x), U (2.9x), ADBE (2.8x), COIN (2.5x), MU (2.5x)
+- Achats possibles (bougie haussière) : U, COIN, MU
+  - MU : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 2
+  - U : achat 53.74 à 09:36:12 → sortie 53.37 à 09:41:24 = **-1.26 R**
+  - COIN : achat 107.48 à 09:39:15 → sortie 106.5 à 09:39:44 = **-1.29 R** (stoppé dans la minute d’entrée)
+- Résultat du jour : -0.16 $ → capital du bot : **48.53 $** (EN VIE)

@@ -124,3 +124,6 @@ date,sym,triggered,trigger,entry,exit,t_entry,t_exit,stopdist,R,stopped,stopped_
 2026-12-08,CMCSA,True,26.79,26.81,26.72,09:38:59,12:06:08,0.07,-1.286,True,False,0.286,0.36377,-0.0327,,False,A
 2026-12-08,CVS,False,,,,,,,,,,,,,,,A
 2026-12-08,JNJ,True,269.02,269.79,269.4,09:36:56,09:37:05,0.5942,,False,False,1.296,0.03615,-0.0141,"glissement excessif (variante A), hors statistiques",False,A
+2026-12-09,U,True,53.7,53.74,53.37,09:36:12,09:41:24,0.2934,-1.261,True,False,0.136,0.18119,-0.067,,False,A
+2026-12-09,COIN,True,107.45,107.48,106.5,09:39:15,09:39:44,0.7614,-1.287,True,True,0.039,0.09059,-0.0888,,True,A
+2026-12-09,MU,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A
