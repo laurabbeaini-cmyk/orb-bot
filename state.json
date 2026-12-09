@@ -2489,6 +2489,59 @@
    ],
    "final": true,
    "pnl": -0.0777
+  },
+  "2026-12-09": {
+   "picks": [
+    {
+     "sym": "U",
+     "trigger": 53.7,
+     "stopdist": 0.2934,
+     "relvol": 2.87,
+     "atr": 2.934,
+     "stop_placed": true
+    },
+    {
+     "sym": "COIN",
+     "trigger": 107.45,
+     "stopdist": 0.7614,
+     "relvol": 2.53,
+     "atr": 7.614,
+     "stop_placed": true
+    },
+    {
+     "sym": "MU",
+     "trigger": 692.34,
+     "stopdist": 6.6232,
+     "relvol": 2.47,
+     "atr": 66.232,
+     "gap_skipped": true
+    }
+   ],
+   "equity_start": 48.6852,
+   "selected": true,
+   "selected_at": "09:35:33",
+   "top5": [
+    {
+     "sym": "RIVN",
+     "relvol": 4.164060073715113
+    },
+    {
+     "sym": "U",
+     "relvol": 2.8684953372649216
+    },
+    {
+     "sym": "ADBE",
+     "relvol": 2.831990054016977
+    },
+    {
+     "sym": "COIN",
+     "relvol": 2.5324475838098444
+    },
+    {
+     "sym": "MU",
+     "relvol": 2.472538571378818
+    }
+   ]
   }
  }
 }
