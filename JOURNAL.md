@@ -420,3 +420,11 @@
   - U : achat 53.74 à 09:36:12 → sortie 53.37 à 09:41:24 = **-1.26 R**
   - COIN : achat 107.48 à 09:39:15 → sortie 106.5 à 09:39:44 = **-1.29 R** (stoppé dans la minute d’entrée)
 - Résultat du jour : -0.16 $ → capital du bot : **48.53 $** (EN VIE)
+
+## Thursday 10 December 2026
+- Top 5 à 09:35:41 NY : ADBE (21.9x), SOFI (4.1x), CCL (3.9x), UAL (3.5x), PFE (3.1x)
+- Achats possibles (bougie haussière) : ADBE, UAL, PFE
+  - UAL : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 1
+  - ADBE : achat 204.82 à 10:05:46 → sortie 203.5 à 10:21:36 = **-1.48 R**
+- Résultat du jour : -0.06 $ → capital du bot : **48.47 $** (EN VIE)
