@@ -2544,6 +2544,58 @@
    ],
    "final": true,
    "pnl": -0.1558
+  },
+  "2026-12-10": {
+   "picks": [
+    {
+     "sym": "ADBE",
+     "trigger": 204.75,
+     "stopdist": 0.8932,
+     "relvol": 21.93,
+     "atr": 8.932,
+     "stop_placed": true
+    },
+    {
+     "sym": "UAL",
+     "trigger": 105.15,
+     "stopdist": 0.4563,
+     "relvol": 3.46,
+     "atr": 4.563,
+     "gap_skipped": true
+    },
+    {
+     "sym": "PFE",
+     "trigger": 28.97,
+     "stopdist": 0.0607,
+     "relvol": 3.07,
+     "atr": 0.607
+    }
+   ],
+   "equity_start": 48.5294,
+   "selected": true,
+   "selected_at": "09:35:41",
+   "top5": [
+    {
+     "sym": "ADBE",
+     "relvol": 21.925986173241157
+    },
+    {
+     "sym": "SOFI",
+     "relvol": 4.056909070804615
+    },
+    {
+     "sym": "CCL",
+     "relvol": 3.8517422969187676
+    },
+    {
+     "sym": "UAL",
+     "relvol": 3.4584366837149068
+    },
+    {
+     "sym": "PFE",
+     "relvol": 3.0660585008512027
+    }
+   ]
   }
  }
 }
