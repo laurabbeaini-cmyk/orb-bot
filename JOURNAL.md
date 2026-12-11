@@ -428,3 +428,11 @@
 - Trades exécutés : 1
   - ADBE : achat 204.82 à 10:05:46 → sortie 203.5 à 10:21:36 = **-1.48 R**
 - Résultat du jour : -0.06 $ → capital du bot : **48.47 $** (EN VIE)
+
+## Friday 11 December 2026
+- Top 5 à 09:35:33 NY : HAL (6.0x), CLF (5.2x), CVX (3.8x), AAL (2.8x), DAL (2.2x)
+- Achats possibles (bougie haussière) : AAL, DAL
+  - DAL : cassure déjà faite → pas d'entrée (variante A)
+- Trades exécutés : 1
+  - AAL : achat 12.52 à 09:36:16 → sortie 12.45 à 09:40:44 = **-1.26 R**
+- Résultat du jour : -0.05 $ → capital du bot : **48.41 $** (EN VIE)

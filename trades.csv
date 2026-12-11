@@ -130,3 +130,5 @@ date,sym,triggered,trigger,entry,exit,t_entry,t_exit,stopdist,R,stopped,stopped_
 2026-12-10,ADBE,True,204.75,204.82,203.5,10:05:46,10:21:36,0.8932,-1.478,True,False,0.078,0.04739,-0.0626,,False,A
 2026-12-10,UAL,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A
 2026-12-10,PFE,False,,,,,,,,,,,,,,,A
+2026-12-11,AAL,True,12.51,12.52,12.45,09:36:16,09:40:44,0.0557,-1.257,True,False,0.18,0.77423,-0.0542,,False,A
+2026-12-11,DAL,False,,,,,,,,,,,,,"gap, pas d'entrée (variante A)",,A
